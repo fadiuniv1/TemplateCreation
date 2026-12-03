@@ -1,50 +1,46 @@
 # TemplateCreation
-Image Template Creator
-This project allows users to create templates with custom information, photos, and logos. The templates are created using the Python library PIL (Pillow) and the user interface is built with tkinter.
 
-# Getting Started
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
+Image Template Creator is a small Tkinter app that makes social-media templates with your own logo, photos and contact text. It uses Pillow to draw the image.
 
-# Prerequisites
-You will need to have Python and pip installed on your machine. You can check if you have them by running the following commands in your command line:
+## Getting started
+
+You need Python 3 and pip. Check them with:
+
+```bash
+python --version
+pip --version
 ```
-  python --version
-  pip --version
-  ```
-# Installing
-First, clone the repository to your local machine:
+
+Clone the repository and install the dependency:
+
+```bash
+git clone https://github.com/fadiuniv1/TemplateCreation.git
+cd TemplateCreation
+pip install -r requirements.txt
 ```
-  git clone https://github.com/fadiuniv1/image-template-creator.git
+
+Run the app from the project directory:
+
+```bash
+python main.py
 ```
-# Navigate to the project directory:
-```
-  cd image-template-creator
-```
-# Install the required packages:
-```
-  pip install -r requirements.txt
-```
-# Running the program
-To run the program, simply run the following command in the project directory:
-```python
-   python main.py
-  ```
-This will open the user interface where you can select a logo, enter your phone number and Instagram handle, and text. You can also select photos from the folder and create a template.
 
-# Built With
+Select a logo and one or more photos, fill in the phone number, Instagram handle and text, then click **Create template**. Each run saves a new `template_with_information*.jpg` file so earlier templates are not overwritten.
 
-Python - The programming language used
-Pillow (PIL) - The image processing library used
-tkinter - The library used for the user interface
+## Built with
 
+- Python
+- Pillow (PIL) for image work
+- tkinter for the UI
 
-# Authors
-Fadi Abu Saleh - Initial work - fadiuniv1
+## Author
 
+Fadi Abu Saleh (fadiuniv1)
 
-# License
-This project is licensed under the MIT License - see the LICENSE.md file for details.
+## License
 
-# Acknowledgments
-Inspiration for this project came from a need to create custom templates for social media posts.
-The sample photos used in this project were sourced from Pexels and are free for personal and commercial use.
+MIT. See `LICENSE`.
+
+## Acknowledgments
+
+The idea came from needing quick templates for social-media posts. The sample photos came from Pexels and are free for personal and commercial use.
