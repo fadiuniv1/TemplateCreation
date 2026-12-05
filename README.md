@@ -4,7 +4,7 @@ Image Template Creator is a small Tkinter app that makes social-media templates 
 
 ## Getting started
 
-You need Python 3 and pip. Check them with:
+You need Python 3 and pip (Tkinter is included with most Python installs; on Debian/Ubuntu install python3-tk). Check them with:
 
 ```bash
 python --version
@@ -44,3 +44,4 @@ MIT. See `LICENSE`.
 ## Acknowledgments
 
 The idea came from needing quick templates for social-media posts. The sample photos came from Pexels and are free for personal and commercial use.
+
